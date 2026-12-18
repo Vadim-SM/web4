@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Перелік вправ за групами м’язів, тривалістю та складністю.">
+  <title>Каталог – Каталог вправ</title>
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header id="top">
+    <p><strong>Каталог вправ для тренувань</strong></p>
+    <p>Автор: Мусієнко Вадим, ІН-42/1.</p>
+    <img src="images/avatar.jpg" width="200" height="133" alt="Фото автора сторінки">
+    <nav aria-label="Основна навігація">
+      <ul>
+        <li><a href="index.html" aria-current="page">Каталог</a></li>
+        <li><a href="about.html">Про проєкт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Каталог вправ</h1>
+    <section id="filters">
+      <h2>Фільтри та сортування</h2>
+      <form>
+        <p>
+          <label for="search">Пошук вправи</label>
+          <input type="search" id="search" name="search">
+        </p>
+        <p>
+          <label for="category">Група м’язів</label>
+          <select id="category" name="category">
+            <option value="">Усі</option>
+            <option value="legs">Ноги</option>
+            <option value="chest">Груди</option>
+            <option value="core">Прес</option>
+            <option value="back">Спина</option>
+            <option value="shoulders">Плечі</option>
+            <option value="full">Все тіло</option>
+          </select>
+        </p>
+        <p>
+          <label for="sort">Сортувати</label>
+          <select id="sort" name="sort">
+            <option value="name">За назвою</option>
+            <option value="duration">За тривалістю</option>
+            <option value="date">За датою</option>
+          </select>
+        </p>
+        <button type="submit">Застосувати</button>
+      </form>
+    </section>
+
+    <section id="catalog">
+      <h2>Вправи</h2>
+      <ul class="catalog">
+        <li>
+          <article class="card" id="exercise-squat" data-category="legs">
+            <h3><a href="details.html">Присідання</a></h3>
+            <img src="images/squat-400.jpg" srcset="images/squat-400.jpg 400w, images/squat-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина виконує присідання з рівною спиною" title="Присідання" fetchpriority="high">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Ноги</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="60">60 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Початковий</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-01">1 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Виконано</dd>
+            </dl>
+            <p>Ноги на ширині плечей, спина рівна. Відводьте таз назад і опускайтеся до паралелі стегон з підлогою.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="exercise-pushup" data-category="chest">
+            <h3><a href="details.html">Віджимання</a></h3>
+            <img src="images/pushup-400.jpg" srcset="images/pushup-400.jpg 400w, images/pushup-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина віджимається від підлоги" title="Віджимання" loading="lazy">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Груди</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="40">40 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Середній</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-03">3 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Виконано</dd>
+            </dl>
+            <p>Долоні трохи ширше плечей, тіло утворює пряму лінію. Опускайтеся, доки груди майже не торкнуться підлоги.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="exercise-plank" data-category="core">
+            <h3><a href="details.html">Планка</a></h3>
+            <img src="images/plank-400.jpg" srcset="images/plank-400.jpg 400w, images/plank-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина стоїть у планці на передпліччях" title="Планка" loading="lazy">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Прес</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="45">45 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Початковий</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-05">5 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Ще не виконано</dd>
+            </dl>
+            <p>Упор на передпліччя, лікті під плечима. Напружте прес і не прогинайте поперек.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="exercise-pullup" data-category="back">
+            <h3><a href="details.html">Підтягування</a></h3>
+            <img src="images/pullup-400.jpg" srcset="images/pullup-400.jpg 400w, images/pullup-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина підтягується на перекладині" title="Підтягування" loading="lazy">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Спина</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="30">30 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Високий</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-08">8 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Ще не виконано</dd>
+            </dl>
+            <p>Хват трохи ширше плечей. Тягніться грудьми до перекладини без ривків і плавно опускайтеся.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="exercise-press" data-category="shoulders">
+            <h3><a href="details.html">Жим гантелей угору</a></h3>
+            <img src="images/press-400.jpg" srcset="images/press-400.jpg 400w, images/press-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина тисне гантелі над головою" title="Жим гантелей угору" loading="lazy">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Плечі</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="45">45 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Середній</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-10">10 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Ще не виконано</dd>
+            </dl>
+            <p>Гантелі на рівні плечей. На видиху вижміть їх угору, не прогинаючи спину.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="exercise-burpee" data-category="full">
+            <h3><a href="details.html">Берпі</a></h3>
+            <img src="images/burpee-400.jpg" srcset="images/burpee-400.jpg 400w, images/burpee-800.jpg 800w"
+                 sizes="(max-width: 600px) 100vw, 400px" width="400" height="266"
+                 alt="Людина виконує стрибкову фазу берпі" title="Берпі" loading="lazy">
+            <dl>
+              <dt>Група м’язів</dt>
+              <dd>Все тіло</dd>
+              <dt>Тривалість</dt>
+              <dd><data value="30">30 секунд</data></dd>
+              <dt>Рівень складності</dt>
+              <dd>Високий</dd>
+              <dt>Додано</dt>
+              <dd><time datetime="2026-12-14">14 грудня 2026</time></dd>
+              <dt>Стан</dt>
+              <dd>Виконано</dd>
+            </dl>
+            <p>З присіду перейдіть в упор лежачи, поверніть ноги назад і вистрибніть угору.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <article id="about">
+      <h2>Про мене</h2>
+      <p>Я навчаюся веброзробки та цікавлюся спортом. Цей каталог допомагає мені планувати тренування.</p>
+      <section id="hobbies">
+        <h3>Мої хобі</h3>
+        <ul>
+          <li>Біг</li>
+          <li>Плавання</li>
+          <li>Програмування</li>
+        </ul>
+      </section>
+    </article>
+
+    <aside id="tips">
+      <h2>Корисно знати</h2>
+      <p>Перед тренуванням приділіть 5–10 хвилин розминці.</p>
+    </aside>
+  </main>
+
+  <footer id="contacts">
+    <p>© <time datetime="2026">2026</time> Мусієнко Вадим</p>
+    <p><a href="#top">Нагору</a></p>
+  </footer>
+</body>
+</html>
